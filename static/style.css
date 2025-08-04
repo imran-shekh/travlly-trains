@@ -1,0 +1,187 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to bottom, #264653, #457b9d 80%);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 22px 0;
+    text-align: center;
+    background: rgba(34, 34, 34, 0.85);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #f9c74f;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+main {
+    flex: 1;
+    padding: 30px 8px 20px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.search-form-section {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 24px 14px 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+}
+
+#search-form input, #search-form select {
+    font-size: 1rem;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    min-width: 140px;
+}
+
+#search-form button {
+    background: #f9c74f;
+    color: #222;
+    font-weight: 600;
+    padding: 9px 22px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.25s;
+}
+
+#search-form button:hover {
+    background: #e9b949;
+}
+
+#results-section {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 24px 12px 18px;
+    min-height: 120px;
+}
+
+#results-section h2 {
+    color: #f9c74f;
+    margin-bottom: 15px;
+}
+
+.train-card {
+    background: rgba(255, 255, 255, 0.11);
+    padding: 18px 13px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.11);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.train-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 7px;
+}
+
+.train-num {
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.train-name {
+    font-size: 1rem;
+    color: #f9c74f;
+    font-weight: 500;
+}
+
+.train-details {
+    font-size: 0.98rem;
+    margin-bottom: 7px;
+}
+
+.arrow-symbol {
+    color: #ccc;
+}
+
+.train-duration {
+    color: #6cf;
+}
+
+.train-meta {
+    font-size: 0.93rem;
+    color: #b5b5b5;
+    margin-bottom: 5px;
+}
+
+.book-btn {
+    background: #38b000;
+    color: #fff;
+    padding: 7px 16px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: auto;
+    transition: background 0.2s;
+}
+
+.book-btn:disabled {
+    background: #a5d6a7;
+    color: #333;
+    cursor: wait;
+}
+
+.book-btn:hover {
+    background: #118c36;
+}
+
+.book-btn.booked {
+    background-color: #2196f3 !important;
+}
+
+.book-btn.booking-failed {
+    background-color: #e63946 !important;
+}
+
+footer {
+    text-align: center;
+    background: #15223b;
+    padding: 18px 0;
+    color: #bbb;
+    font-size: 1rem;
+    margin-top: 30px;
+}
+
+@media (max-width: 550px) {
+    main {
+        padding: 12px 2vw;
+    }
+
+    .train-card {
+        padding: 13px 7px;
+    }
+
+    .search-form-section {
+        padding: 14px 4px 10px;
+    }
+}
